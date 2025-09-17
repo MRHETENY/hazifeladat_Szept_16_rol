@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('bg.png');
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    height: 150px;
+    background-image: url('logo3.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 4em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+}
+
+main {
+    display: flex;
+    padding: 20px;
+}
+
+.sidebar {
+    width: 25%;
+    padding: 10px;
+    background-color: #f1f1f1;
+    margin-right: 20px;
+}
+
+.block {
+    margin-bottom: 20px;
+}
+
+.block h3 {
+    background-color: #f6a62f; /* Barnás szín a mintakép alapján */
+    color: white;
+    padding: 8px;
+    margin: 0 0 10px 0;
+    font-size: 1.2em;
+}
+
+.div-menu a {
+    display: block;
+    color: #333;
+    padding: 5px 0;
+    text-decoration: none;
+}
+
+.content {
+    width: 75%;
+    padding: 10px;
+}
+
+.news {
+    margin-bottom: 30px;
+    overflow: hidden; /* Ez a sor a megoldás */
+}
+
+.news h2 {
+    background-color: #f6a62f; /* Barnás szín a mintakép alapján */
+    color: white;
+    padding: 8px;
+    margin: 0 0 15px 0;
+    font-size: 1.5em;
+}
+
+.kep {
+    float: left;
+    margin: 0 15px 15px 0;
+}
+
+footer {
+    background-color: #f6a62f; /* Barnás szín a mintakép alapján */
+    color: white;
+    text-align: center;
+    padding: 10px;
+    clear: both;
+}
